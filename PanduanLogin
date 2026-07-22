@@ -1,0 +1,11 @@
+Untuk mengakses halaman User
+- Localhost:8080/kosta
+Akun untuk login ke dalam Aplikasi KOSTA
+- Username: username
+- Password: 12345
+
+Untuk mengakses halaman Admin
+- Localhost:8080/kosta/admin
+Akun untuk login ke dalam Aplikasi KOSTA Admin
+- Username: admin
+- Password: 12345
