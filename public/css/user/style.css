@@ -1,0 +1,285 @@
+.room-list-container .room-card {
+    background-color: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Shadow lebih lembut */
+    border-radius: 12px;
+    padding: 0; /* Padding 0 agar gambar bisa menempel ke pinggir jika diinginkan */
+    margin-bottom: 30px;
+    overflow: hidden;
+    border: 1px solid #eee;
+    touch-action: pan-y;
+}
+
+.room-list-container .room-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.room-list-container .room-img-wrapper {
+    width: 100%;
+    height: 100%; /* Tinggi gambar konsisten */
+    overflow: hidden;
+}
+
+.room-list-container .room-img-top {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+.room-list-container .room-img-top:hover {
+    transform: scale(1.05); /* Efek zoom saat hover */
+}
+
+.room-list-container .room-body {
+    padding: 20px;
+}
+
+.room-list-container .room-title {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.room-list-container .room-info {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+/* Style Khusus Zoom Image agar tetap global tapi unik */
+.room-zoom-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 10000;
+    background-color: rgba(0, 0, 0, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: zoom-out;
+}
+
+.room-zoom-overlay img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 4px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* ---------------------------------------- */
+
+/* Auth Pages Styles (Login & Register) */
+.auth-body {
+    background-color: #f6f7fe;
+    font-family: 'Cambria', serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}
+/* Memastikan pesan error (validation) berwarna merah */
+.invalid-feedback {
+    display: block; /* Memastikan pesan muncul jika ada teksnya */
+    color: #dc3545 !important; /* Warna merah standar Bootstrap */
+    font-size: 13px;
+    font-family: 'Poppins', sans-serif;
+    margin-top: 4px;
+    font-weight: 500;
+}
+
+.auth-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    transform: translate(-50%, -50%);
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2); /* Shadow lebih halus dibanding murni hitam */
+    padding: 15px 30px;
+    box-sizing: border-box;
+}
+
+.auth-container .form-control{
+    font-size: 14px;
+    padding: 10px 12px;
+}
+
+.auth-judul {
+    font-family: 'Poppins', sans-serif;
+    color: #2D2D2D;
+    font-weight: 700;
+    font-size: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+.auth-label {
+    font-family: 'Cambria', serif;
+    font-size: 16px;
+    color: #2D2D2D;
+    display: block;
+    margin-bottom: 0 !important; 
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* Pastikan ini ada di style.css kamu */
+
+.auth-input-group .form-check {
+    padding-left: 0 !important; /* Reset padding bawaan bootstrap */
+    margin-right: 0;            /* Kita pakai gap saja */
+    display: flex;
+    align-items: center;
+}
+
+.auth-input-group .form-check-input {
+    float: none;                /* Menghilangkan float agar sejajar dengan flexbox */
+    margin-right: 10px !important; /* Jarak bulatan ke teks (Laki-laki) */
+    width: 18px;                /* Ukuran bulatan diperbesar sedikit */
+    height: 18px;
+}
+
+/* Jika layar sangat sempit, biarkan dia membungkus tapi tetap rapi */
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+/* Perbesar sedikit ukuran font label kecilnya */
+.auth-label-sm {
+    font-size: 16px;
+    cursor: pointer;
+    line-height: 1; /* Menghindari spasi tinggi baris berlebih */
+}
+
+.auth-input-group {
+    margin-bottom: 3px;
+}
+
+.auth-btn {
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    border-radius: 8px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.auth-link-text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: #666;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.auth-link-hover:hover {
+    text-decoration: none;
+    color: #2D2D2D;
+    font-weight: 600;
+}
+
+.form-wrapper-pesan {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f6f7fe;
+    padding: 20px;
+}
+
+.form-container-pesan{
+    width: 100%;
+    height: 100%;
+    max-height: 640px;
+    max-width: 800px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 3px 3px 6px 2px #000;
+    padding: 30px;
+}
+
+.receipt-card {
+    background: #fff;
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 2px; /* Struk biasanya kaku */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+    /* Efek gerigi di bawah struk */
+.receipt-card::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 100%;
+    height: 10px;
+    background: linear-gradient(-45deg, #f8f9fa 5px, transparent 0),
+                linear-gradient(45deg, #f8f9fa 5px, transparent 0);
+    background-size: 10px 10px;
+}
+
+.receipt-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.receipt-header h4 {
+    font-weight: 800;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+.receipt-header p {
+    font-size: 0.85rem;
+    color: #777;
+}
+
+.dashed-line {
+    border-top: 2px dashed #ddd;
+    margin: 15px 0;
+}
+
+.receipt-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+.receipt-row span:first-child {
+    color: #888;
+}
+
+.receipt-row span:last-child {
+    font-weight: 600;
+    text-align: right;
+}
+
+.receipt-total {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    font-weight: 800;
+    font-size: 1.1rem;
+    color: #000;
+}
