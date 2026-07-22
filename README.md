@@ -2,7 +2,7 @@
 
 ## KOSTA
 
-Aplikasi KOSTA adalah aplikasi berbasis website dibangun untuk memudahkan pelanggan dalam melakukan pemesanan kamar kos yang ada di KOSTA
+Aplikasi KOSTA adalah aplikasi berbasis website dibangun untuk memudahkan pelanggan dalam melakukan pemesanan kamar kos yang ada di KOSTA. Aplikasi ini dibangun dengan framework CI4 dan boostsrap serta bahasa pemgrogramaan PHP, JavaScript, CSS, & HTML.
 
 ## Documentation
 Dashboard Admin:
@@ -12,7 +12,7 @@ Dashboard User:
 <img width="1920" height="899" alt="Screenshot (7)" src="https://github.com/user-attachments/assets/550ccdb6-7e57-41c3-b69e-35462605c1f2" />
 
 ### Tech Stack
-Berikut teknologi yang digunakan untuk membangun website sistem informasi akademik ini:
+Berikut teknologi yang digunakan untuk membangun website Aplikasi Kosta ini:
 
 - Language: HTML, CSS, PHP, & JavaScript.
 - Framework: Boostsrap, & CodeIgniter 4.
